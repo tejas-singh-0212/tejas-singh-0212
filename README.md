@@ -93,7 +93,7 @@ I enjoy:
 
 ### 🔧 [Tool Directory - AI & Dev Tools](https://github.com/tejas-singh-0212/tool-directory)
 **Status:** 🌐 [Live Demo](https://tejastools.qd.je/)
-- **The Goal:** A searchable directory of 270+ AI tools, developer resources, and web apps across 26 categories.
+- **The Goal:** A searchable directory of 350+ AI tools, developer resources, and web apps across 26 categories.
 - **Tech Stack:** Vanilla HTML/CSS/JS, Python (validation), GitHub Actions (CI), GitHub Pages
 - **Key Features:** Zero-dependency (no frameworks, no build step, no backend), live client-side search & category filters, dark/light mode with persistence, one-click URL copy, CI with JSON schema validation + automated link health checks.
 
