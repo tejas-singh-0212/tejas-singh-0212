@@ -78,21 +78,21 @@ I enjoy:
 ## 🚀 Key Projects
 
 ### 🛠️ [SkillHub - Full-Stack Skill Sharing Platform](https://github.com/tejas-singh-0212/SkillHub)
-**Status:** 🌐 [Live Demo](https://skill-hub-gir9.vercel.app/) 
+**Status:** 🌐 [SkillHub](https://skill-hub-gir9.vercel.app/) 
 - **The Goal:** A robust platform for users to discover, share, and manage professional skills.
 - **Tech Stack:** Next.js, React 18, Tailwind CSS, Firebase Auth, Firestore (NoSQL), react-leaflet, geofire-common, Nominatim API, ImgBB API
 - **Key Features:** Developed custom CRUD logic for skill management, integrated a persistent database, and handled secure user sessions.
 - **Challenge Overcome:** Transitioned from basic script logic to a multi-tier architecture, ensuring seamless communication between the frontend and backend.
 
 ### 🛡️ [Suraksha-Path - Safety-First Navigation](https://github.com/tejas-singh-0212/Suraksha-Path)
-**Status:** 🌐 [Live Demo](https://suraksha-path-mu.vercel.app/)
+**Status:** 🌐 [Suraksha-Path](https://suraksha-path-mu.vercel.app/)
 - **The Goal:** A smart city navigation prototype that prioritizes pedestrian safety over speed using a weighted Safety Index.
 - **Tech Stack:** React 18, Flask, MapLibre GL, Tailwind CSS, Pandas, NumPy, SciPy (KDTree), LocationIQ API
 - **Key Features:** Safety Score routing (lighting, police proximity, crowd density, crime data), real-time GPS auto-follow, AI-driven KDTree spatial risk analysis over a 2,000-point urban dataset, one-tap Emergency SOS with siren + strobe.
 - **Built for:** Hackathon 2026 — Team STRAWHATS, Bengaluru dataset.
 
 ### 🔧 [Tool Directory - AI & Dev Tools](https://github.com/tejas-singh-0212/tool-directory)
-**Status:** 🌐 [Live Demo](https://tejastools.qd.je/)
+**Status:** 🌐 [Ultimate Toolkit](https://toollkit.qd.je/)
 - **The Goal:** A searchable directory of 380+ AI tools, developer resources, and web apps across 26 categories.
 - **Tech Stack:** Vanilla HTML/CSS/JS, Python (validation), GitHub Actions (CI), GitHub Pages
 - **Key Features:** Zero-dependency (no frameworks, no build step, no backend), live client-side search & category filters, dark/light mode with persistence, one-click URL copy, CI with JSON schema validation + automated link health checks.
