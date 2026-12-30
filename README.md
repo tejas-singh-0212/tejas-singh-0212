@@ -45,7 +45,7 @@
 <tr>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/tejas-singh-0212/setu"><img src="https://img.shields.io/badge/Setu-0E7490?style=for-the-badge&logo=react&logoColor=white" alt="Setu"/></a>
+<h3 align="center"><a href="https://github.com/tejas-singh-0212/setu">Setu</a></h3>
 
 **Ananta Hackathon · SMVDU**
 
@@ -62,7 +62,7 @@
 </td>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/tejas-singh-0212/SkillHub"><img src="https://img.shields.io/badge/SkillHub-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="SkillHub"/></a>
+<h3 align="center"><a href="https://github.com/tejas-singh-0212/SkillHub">SkillHub</a></h3>
 
 <a href="https://unstop.com/hackathons/elite-hack-10-jb-institute-of-engineering-and-technology-1633676">**Elite Hack 1.0**</a> · Team Bit Benders
 
@@ -81,7 +81,7 @@
 <tr>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/tejas-singh-0212/Suraksha-Path"><img src="https://img.shields.io/badge/Suraksha_Path-DC2626?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Suraksha-Path"/></a>
+<h3 align="center"><a href="https://github.com/tejas-singh-0212/Suraksha-Path">Suraksha-Path</a></h3>
 
 <a href="https://hackculture.io/hackathons/witchhunt">**WitchHunt by HackCulture**</a> · Team STRAWHATS
 
@@ -98,7 +98,7 @@
 </td>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/tejas-singh-0212/tool-directory"><img src="https://img.shields.io/badge/Tool_Directory-059669?style=for-the-badge&logo=bookstack&logoColor=white" alt="Tool Directory"/></a>
+<h3 align="center"><a href="https://github.com/tejas-singh-0212/tool-directory">Tool Directory</a></h3>
 
 Open source · 11 forks
 
@@ -117,7 +117,7 @@ Open source · 11 forks
 <tr>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/tejas-singh-0212/Debrief"><img src="https://img.shields.io/badge/Debrief-92400E?style=for-the-badge&logo=fastapi&logoColor=white" alt="Debrief"/></a>
+<h3 align="center"><a href="https://github.com/tejas-singh-0212/Debrief">Debrief</a></h3>
 
 <a href="https://debrief-weld.vercel.app">**ABTalks Vibe Coding Hackathon (The AI Cohort)**</a>
 
@@ -134,7 +134,7 @@ Open source · 11 forks
 </td>
 <td width="50%" valign="top" align="center">
 
-<a href="https://github.com/tejas-singh-0212/CPP-playground"><img src="https://img.shields.io/badge/DSA_/_CP_Practice-1F8AC0?style=for-the-badge&logo=cplusplus&logoColor=white" alt="DSA and CP Practice"/></a>
+<h3 align="center"><a href="https://github.com/tejas-singh-0212/CPP-playground">DSA / CP Practice</a></h3>
 
 C++ · LeetCode · Codeforces
 
