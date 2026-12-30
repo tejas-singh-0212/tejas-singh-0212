@@ -154,7 +154,16 @@ C++ · LeetCode · Codeforces
 </div>
 
 ---
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tejas-singh-0212&theme=tokyonight&show_icons=true)](https://github.com/stats-organization/github-stats-extended) ![GitHub Streak](https://streak-stats.demolab.com?user=tejas-singh-0212&theme=tokyonight&hide_border=true)
+<table>
+  <tr>
+    <td>
+      <img src="https://github-stats-extended.vercel.app/api?username=tejas-singh-0212&theme=tokyonight&show_icons=true)](https://github.com/stats-organization/github-stats-extended" alt="Github Stats">
+    </td>
+    <td>
+      <img src="https://streak-stats.demolab.com?user=tejas-singh-0212&theme=tokyonight&hide_border=true" alt="Github Streak">
+    </td>
+  </tr>
+</table> 
 
 ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tejas-singh-0212&theme=github-dark)
 ---
