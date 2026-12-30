@@ -1,5 +1,5 @@
 % Tejas Singh — One-page ATS-friendly resume
-% Compile with: pdflatex Tejas_Singh_Resume.tex
+% Compile with: pdflatex resume.tex
 
 \documentclass[10pt,a4paper]{article}
 
@@ -11,6 +11,13 @@
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{microtype}
+
+\hypersetup{
+  pdftitle={Tejas Singh Resume},
+  pdfauthor={Tejas Singh},
+  pdfsubject={Backend, Cloud and DevOps},
+  pdfkeywords={JavaScript, Python, C, C++, Node.js, Express, PostgreSQL, SQL, Docker, Go, Linux, Git, GitHub Actions, REST APIs, LeetCode, Codeforces}
+}
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
@@ -24,19 +31,14 @@
   {}
   [\vspace{-0.45em}\rule{\textwidth}{0.4pt}]
 
-\titlespacing*{\section}{0pt}{7pt}{4pt}
+\titlespacing*{\section}{0pt}{5pt}{3pt}
 
 \setlist[itemize]{
   leftmargin=1.15em,
-  itemsep=1.5pt,
+  itemsep=1pt,
   topsep=1pt,
   parsep=0pt,
   partopsep=0pt
-}
-
-\newcommand{\resumeProject}[4]{
-  \textbf{#1} \hfill \href{#2}{GitHub} \\
-  \textit{#3} \hfill #4
 }
 
 \begin{document}
@@ -50,7 +52,7 @@
     \;|\;
     \href{https://linkedin.com/in/tejas-singh-4695a1386}{linkedin.com/in/tejas-singh-4695a1386}
     \;|\;
-    \href{https://leetcode.com/u/ti7rd2gBwq/}{LeetCode}
+    \href{https://leetcode.com/u/tejas-singh-1729/}{LeetCode}
     \;|\;
     \href{https://codeforces.com/profile/tejas.singh}{Codeforces}
 \end{center}
@@ -62,60 +64,84 @@
 B.Tech. in Computer Science and Engineering \hfill \textbf{CGPA: 9.45/10}
 
 \section*{Technical Skills}
-\textbf{Languages:} C, C++, Python, Go (learning)\\
-\textbf{DevOps / Systems:} Linux (Parrot OS), Git, GitHub Actions, Docker (familiar)\\
-\textbf{ML / DL:} NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, Keras, PyTorch; ANN, CNN, Transfer Learning\\
-\textbf{Web / Backend:} React, Next.js, Flask, Firebase, Firestore, MapLibre, Leaflet, REST APIs
+\textbf{Languages:} JavaScript, Python, C, C++\\
+\textbf{Backend and Cloud (currently learning):} Node.js, Express, PostgreSQL, SQL, Docker, Go\\
+\textbf{DevOps and Tools:} Linux (Parrot OS), Git, GitHub Actions
+
+\section*{Experience}
+
+\textbf{Technical Lead, Code Club, SMVDU} \hfill Aug 2026--present\\
+\textit{DSA-oriented student club}
+\begin{itemize}
+  \item Mentored around 100 students in DSA, problem solving and competitive programming.
+  \item Led DSA sessions and organized internal coding contests for club members.
+\end{itemize}
+
+\textbf{Research Intern} \hfill 1 Jun--15 Jul 2026\\
+\textit{Under Dr. Vipal Kumar Sharma, Remote}
+\begin{itemize}
+  \item Camouflaged object detection in complex environments: CAMO and CHAMELEON datasets, PyTorch.
+\end{itemize}
 
 \section*{Projects}
 
-\textbf{Tool Directory} \hfill
-\href{https://github.com/tejas-singh-0212/tool-directory}{GitHub}
+\textbf{Setu} \hfill
+\href{https://github.com/tejas-singh-0212/setu}{GitHub}
 \;|\;
-\href{https://toollkit.qd.je/}{Live}\\[-1pt]
-\textit{Python, GitHub Actions, GitHub Pages, JSON}
+\href{https://setu-theta-three.vercel.app}{Live}\\[-1pt]
+\textit{Express, PostgreSQL (Supabase), React, Groq} \hfill \textit{Ananta Hackathon, SMVDU}
 \begin{itemize}
-  \item Built and maintained a searchable directory containing \textbf{400+ tools} across AI, developer, productivity, cybersecurity, and other categories.
-  \item Implemented CI validation on pushes and pull requests to verify JSON syntax and tool-record structure before changes reach \texttt{main}.
-  \item Added a scheduled GitHub Actions workflow that runs \textbf{monthly} link-health checks, with optional strict failure handling for broken URLs.
-  \item Maintained \textbf{250+ commits} and incorporated an external community contribution through a pull request.
+  \item Scheduled probes for websites and REST APIs: latency, status, DNS and certificate expiry.
+  \item Schema-drift and anomaly detection with LLM diagnosis and 3 ranked read-only remedies.
 \end{itemize}
 
 \textbf{SkillHub} \hfill
 \href{https://github.com/tejas-singh-0212/SkillHub}{GitHub}
 \;|\;
 \href{https://skill-hub-gir9.vercel.app/}{Live}\\[-1pt]
-\textit{Next.js, React, Firebase, Firestore, Leaflet, Geohashing}
+\textit{Next.js, Firebase/Firestore, Leaflet, Geohashing} \hfill \textit{Elite Hack 1.0}
 \begin{itemize}
-  \item Built a deployed community marketplace for discovering, booking, and exchanging local skills through paid, free, or barter-based services.
-  \item Implemented geospatial discovery using \textbf{Geohashing} and Firestore bounding-box queries to locate nearby users.
-  \item Added real-time chat, notifications, booking conflict detection, and atomic Firestore updates to prevent unread-count race conditions.
+  \item Marketplace for free, paid or barter skills with geohashing and Firestore bounding-box discovery.
+  \item Real-time chat, notifications, booking conflict detection and atomic unread-count updates.
 \end{itemize}
 
 \textbf{Suraksha Path} \hfill
 \href{https://github.com/tejas-singh-0212/Suraksha-Path}{GitHub}
 \;|\;
 \href{https://suraksha-path-mu.vercel.app/}{Live}\\[-1pt]
-\textit{React, Flask, Python, SciPy, MapLibre, LocationIQ}
+\textit{React, Flask, SciPy KDTree, MapLibre} \hfill \textit{WitchHunt by HackCulture}
 \begin{itemize}
-  \item Developed a hackathon prototype that ranks walking routes by safety rather than distance using lighting, police proximity, crowd density, and crime-risk factors.
-  \item Implemented a \textbf{KDTree}-based nearest-neighbor search over a \textbf{2,000-point} urban safety dataset to score route geometry efficiently.
-  \item Integrated live geolocation tracking, map-based route visualization, and an emergency SOS interface.
+  \item Safety-first routing scoring lighting, police proximity, crowd density and crime risk.
+  \item KDTree scoring over a 2,000-point dataset; live GPS, LocationIQ routing and emergency SOS.
 \end{itemize}
 
-\section*{Research / Internship}
-\textbf{Computer Vision Summer Internship} \hfill 2026\\
-\textit{Under faculty supervision --- Camouflaged Object Detection}
+\textbf{Tool Directory} \hfill
+\href{https://github.com/tejas-singh-0212/tool-directory}{GitHub}
+\;|\;
+\href{https://toollkit.qd.je/}{Live}\\[-1pt]
+\textit{Vanilla JavaScript, GitHub Pages, GitHub Actions} \hfill \textit{Open Source}
 \begin{itemize}
-  \item Studied deep learning foundations and computer vision through CampusX coursework as preparation for research on camouflaged object detection.
-  \item Practiced ANN, CNN, and transfer-learning workflows using \textbf{PyTorch/TensorFlow/Keras} and Google Colab T4 GPUs.
-  \item Currently preparing to begin implementation and experimentation on the assigned camouflaged-object-detection research problem.
+  \item 440 tools across 26 categories with live search and filters; zero-dependency static site.
+  \item GitHub Actions CI for JSON validation and monthly link checks; 250+ commits, 11 forks.
 \end{itemize}
 
-\section*{Certifications}
-\textbf{Python}, \textbf{C}, and \textbf{Go} certifications from Coddy; see
-\href{https://coddy.tech/certifications/iZ8fp4-python-ZP9neU}{Python},
-\href{https://coddy.tech/certifications/iZ8fp4-c-0xW5Z9}{C},
-\href{https://coddy.tech/certifications/iZ8fp4-go-uvjTCx}{Go}.
+\textbf{Debrief} \hfill
+\href{https://github.com/tejas-singh-0212/Debrief}{GitHub}
+\;|\;
+\href{https://debrief-weld.vercel.app}{Live}\\[-1pt]
+\textit{FastAPI, Python, NVIDIA NIM, Redis} \hfill \textit{ABTalks (The AI Cohort)}
+\begin{itemize}
+  \item AI interviewer for a 31-day curriculum with a deterministic 8--10 question adaptive plan.
+  \item Adaptive follow-ups and structured feedback via NVIDIA NIM; Redis-backed sessions on Vercel.
+\end{itemize}
+
+\section*{Competitive Programming and Cloud}
+\textbf{LeetCode:} 115 solved (67 Easy, 44 Medium, 4 Hard), \href{https://leetcode.com/u/tejas-singh-1729/}{@tejas-singh-1729}
+\;|\;
+\textbf{Codeforces:} 223 problems, rating 1046 (max 1120, Newbie), \href{https://codeforces.com/profile/tejas.singh}{@tejas.singh}; C++ preferred.\\
+\textbf{Cloud:} 30+ labs and badges on Google Cloud Skills Boost (Arcade) and Credly:
+\href{https://www.skills.google/public_profiles/ef4b9046-df07-4a40-8e57-265756492321}{Google Arcade}
+\;|\;
+\href{https://www.credly.com/users/tejas-singh.f72c6c12/badges/credly}{Credly}
 
 \end{document}
