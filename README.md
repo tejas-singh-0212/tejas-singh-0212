@@ -2,8 +2,8 @@
 
 **Backend-curious CSE undergrad | CP enthusiast | learning Node.js, Docker & Go**
 
-🎓 B.Tech Computer Science & Engineering, SMVDU Katra (2025-2029) · CGPA: 9.45/10
-💻 Parrot OS · VSCodium
+🎓 B.Tech Computer Science & Engineering, SMVDU Katra (2025-2029) | CGPA: 9.45/10 <br>
+💻 Parrot OS · VSCodium <br>
 🤝 Open to hybrid internships/opportunities
 
 ---
@@ -153,6 +153,10 @@ C++ · LeetCode · Codeforces
 </table>
 </div>
 
+---
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tejas-singh-0212&theme=tokyonight&show_icons=true)](https://github.com/stats-organization/github-stats-extended) ![GitHub Streak](https://streak-stats.demolab.com?user=tejas-singh-0212&theme=tokyonight&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tejas-singh-0212&theme=github-dark)
 ---
 
 ## 📫 Connect With Me
