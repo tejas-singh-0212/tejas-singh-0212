@@ -38,70 +38,120 @@
 
 ---
 
-## 🚀 Projects
+<h2 align="center">🚀 Projects</h2>
 
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<p align="center"><a href="https://github.com/tejas-singh-0212/setu"><img src="https://img.shields.io/badge/Setu-0E7490?style=for-the-badge" alt="Setu"/></a></p>
-<p align="center">Ananta Hackathon · SMVDU</p>
-<ul><li>Watches websites/APIs: latency, status, DNS and cert expiry</li><li>Detects schema drift plus latency/5xx anomalies, with diagnosis and 3 ranked remedies</li><li>Read-only monitoring, a human closes the incident</li></ul>
-<p align="center"><code>React · Express · PostgreSQL (Supabase) · Groq</code></p>
-<p align="center"><a href="https://setu-theta-three.vercel.app"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/setu"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a></p>
+<a href="https://github.com/tejas-singh-0212/setu"><img src="https://img.shields.io/badge/Setu-0E7490?style=for-the-badge&logo=react&logoColor=white" alt="Setu"/></a>
 
-</td>
-<td width="50%" valign="top">
+**Ananta Hackathon · SMVDU**
 
-<p align="center"><a href="https://github.com/tejas-singh-0212/SkillHub"><img src="https://img.shields.io/badge/SkillHub-7C3AED?style=for-the-badge" alt="SkillHub"/></a></p>
-<p align="center"><a href="https://unstop.com/hackathons/elite-hack-10-jb-institute-of-engineering-and-technology-1633676">Elite Hack 1.0</a> · Team Bit Benders</p>
-<ul><li>Local skill exchange: free, paid or barter</li><li>Geospatial discovery map plus real-time chat and bookings</li><li>Conflict detection, ratings, live notifications</li></ul>
-<p align="center"><code>Next.js · Firebase · Leaflet/geohashing</code></p>
-<p align="center"><a href="https://skill-hub-gir9.vercel.app/"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/SkillHub"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a></p>
+<ul align="left">
+<li>Watches websites/APIs: latency, status, DNS and cert expiry</li>
+<li>Detects schema drift plus latency/5xx anomalies, with diagnosis and 3 ranked remedies</li>
+<li>Read-only monitoring, a human closes the incident</li>
+</ul>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<code>React · Express · PostgreSQL (Supabase) · Groq</code>
 
-<p align="center"><a href="https://github.com/tejas-singh-0212/Suraksha-Path"><img src="https://img.shields.io/badge/Suraksha_Path-DC2626?style=for-the-badge" alt="Suraksha-Path"/></a></p>
-<p align="center"><a href="https://hackculture.io/hackathons/witchhunt">WitchHunt by HackCulture</a> · Team STRAWHATS</p>
-<ul><li>Safety-first routing: scores routes by lighting, police proximity and crime data</li><li>SciPy KDTree risk analysis over a 2,000-point Bengaluru dataset</li><li>GPS auto-follow plus one-tap SOS (siren and strobe)</li></ul>
-<p align="center"><code>React · Flask · MapLibre · LocationIQ</code></p>
-<p align="center"><a href="https://suraksha-path-mu.vercel.app/"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/Suraksha-Path"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a></p>
+<a href="https://setu-theta-three.vercel.app"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/setu"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<p align="center"><a href="https://github.com/tejas-singh-0212/tool-directory"><img src="https://img.shields.io/badge/Tool_Directory-059669?style=for-the-badge" alt="Tool Directory"/></a></p>
-<p align="center">Open source · 11 forks</p>
-<ul><li>440 AI/dev tools, 26 categories, live search and filters</li><li>Zero-dependency static site, no build step or backend</li><li>Python CI: JSON validation and link health checks</li></ul>
-<p align="center"><code>Vanilla JS · GitHub Pages · GitHub Actions</code></p>
-<p align="center"><a href="https://toollkit.qd.je/"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/tool-directory"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a></p>
+<a href="https://github.com/tejas-singh-0212/SkillHub"><img src="https://img.shields.io/badge/SkillHub-7C3AED?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="SkillHub"/></a>
+
+<a href="https://unstop.com/hackathons/elite-hack-10-jb-institute-of-engineering-and-technology-1633676">**Elite Hack 1.0**</a> · Team Bit Benders
+
+<ul align="left">
+<li>Local skill exchange: free, paid or barter</li>
+<li>Geospatial discovery map plus real-time chat and bookings</li>
+<li>Conflict detection, ratings, live notifications</li>
+</ul>
+
+<code>Next.js · Firebase · Leaflet/geohashing</code>
+
+<a href="https://skill-hub-gir9.vercel.app/"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/SkillHub"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<p align="center"><a href="https://github.com/tejas-singh-0212/Debrief"><img src="https://img.shields.io/badge/Debrief-92400E?style=for-the-badge" alt="Debrief"/></a></p>
-<p align="center"><a href="https://debrief-weld.vercel.app">ABTalks Vibe Coding Hackathon (The AI Cohort)</a></p>
-<ul><li>AI interviewer built from a learner's completed curriculum</li><li>Adaptive 8-10 question plan with follow-ups per answer</li><li>Structured feedback: strengths, gaps, next steps</li></ul>
-<p align="center"><code>FastAPI · NVIDIA NIM · Redis</code></p>
-<p align="center"><a href="https://debrief-weld.vercel.app"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/Debrief"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a></p>
+<a href="https://github.com/tejas-singh-0212/Suraksha-Path"><img src="https://img.shields.io/badge/Suraksha_Path-DC2626?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Suraksha-Path"/></a>
+
+<a href="https://hackculture.io/hackathons/witchhunt">**WitchHunt by HackCulture**</a> · Team STRAWHATS
+
+<ul align="left">
+<li>Safety-first routing: scores routes by lighting, police proximity and crime data</li>
+<li>SciPy KDTree risk analysis over a 2,000-point Bengaluru dataset</li>
+<li>GPS auto-follow plus one-tap SOS (siren and strobe)</li>
+</ul>
+
+<code>React · Flask · MapLibre · LocationIQ</code>
+
+<a href="https://suraksha-path-mu.vercel.app/"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/Suraksha-Path"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<p align="center"><a href="https://github.com/tejas-singh-0212/CPP-playground"><img src="https://img.shields.io/badge/DSA_/_CP_Practice-1F8AC0?style=for-the-badge" alt="DSA and CP Practice"/></a></p>
-<p align="center">C++ · LeetCode · Codeforces</p>
-<ul><li><a href="https://github.com/tejas-singh-0212/CPP-playground">125 problems</a> practiced in C++</li><li><a href="https://leetcode.com/u/tejas-singh-1729/">LeetCode:</a> 115 solved (67 Easy, 44 Medium, 4 Hard) · @tejas-singh-1729</li><li><a href="https://codeforces.com/profile/tejas.singh">Codeforces:</a> 223 problems · rating 1046 (max 1120, Newbie) · @tejas.singh</li></ul>
-<p align="center"><code>C++ (preferred) · C</code></p>
-<p align="center"><a href="https://github.com/tejas-singh-0212/CPP-playground"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a></p>
+<a href="https://github.com/tejas-singh-0212/tool-directory"><img src="https://img.shields.io/badge/Tool_Directory-059669?style=for-the-badge&logo=bookstack&logoColor=white" alt="Tool Directory"/></a>
+
+Open source · 11 forks
+
+<ul align="left">
+<li>440 AI/dev tools, 26 categories, live search and filters</li>
+<li>Zero-dependency static site, no build step or backend</li>
+<li>Python CI: JSON validation and link health checks</li>
+</ul>
+
+<code>Vanilla JS · GitHub Pages · GitHub Actions</code>
+
+<a href="https://toollkit.qd.je/"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/tool-directory"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/tejas-singh-0212/Debrief"><img src="https://img.shields.io/badge/Debrief-92400E?style=for-the-badge&logo=fastapi&logoColor=white" alt="Debrief"/></a>
+
+<a href="https://debrief-weld.vercel.app">**ABTalks Vibe Coding Hackathon (The AI Cohort)**</a>
+
+<ul align="left">
+<li>AI interviewer built from a learner's completed curriculum</li>
+<li>Adaptive 8-10 question plan with follow-ups per answer</li>
+<li>Structured feedback: strengths, gaps, next steps</li>
+</ul>
+
+<code>FastAPI · NVIDIA NIM · Redis</code>
+
+<a href="https://debrief-weld.vercel.app"><img src="https://img.shields.io/badge/Live-16A34A?style=flat-square" alt="Live demo"/></a> <a href="https://github.com/tejas-singh-0212/Debrief"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/tejas-singh-0212/CPP-playground"><img src="https://img.shields.io/badge/DSA_/_CP_Practice-1F8AC0?style=for-the-badge&logo=cplusplus&logoColor=white" alt="DSA and CP Practice"/></a>
+
+C++ · LeetCode · Codeforces
+
+<ul align="left">
+<li><a href="https://github.com/tejas-singh-0212/CPP-playground">125 problems</a> practiced in C++</li>
+<li><a href="https://leetcode.com/u/tejas-singh-1729/">LeetCode:</a> 115 solved (67 Easy, 44 Medium, 4 Hard) · @tejas-singh-1729</li>
+<li><a href="https://codeforces.com/profile/tejas.singh">Codeforces:</a> 223 problems · rating 1046 (max 1120, Newbie) · @tejas.singh</li>
+</ul>
+
+<code>C++ (preferred) · C</code>
+
+<a href="https://github.com/tejas-singh-0212/CPP-playground"><img src="https://img.shields.io/badge/Code-171515?style=flat-square&logo=github&logoColor=white" alt="Code"/></a>
 
 </td>
 </tr>
 </table>
+</div>
 
 ---
 
