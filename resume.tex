@@ -1,0 +1,121 @@
+% Tejas Singh — One-page ATS-friendly resume
+% Compile with: pdflatex Tejas_Singh_Resume.tex
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.62in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagenumbering{gobble}
+\urlstyle{same}
+
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\vspace{-0.45em}\rule{\textwidth}{0.4pt}]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+\setlist[itemize]{
+  leftmargin=1.15em,
+  itemsep=1.5pt,
+  topsep=1pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+\newcommand{\resumeProject}[4]{
+  \textbf{#1} \hfill \href{#2}{GitHub} \\
+  \textit{#3} \hfill #4
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Tejas Singh}}\\[3pt]
+    Meerut, Uttar Pradesh \;|\;
+    +91 9528910229 \;|\;
+    \href{mailto:tejassingh74823@gmail.com}{tejassingh74823@gmail.com}\\
+    \href{https://github.com/tejas-singh-0212}{github.com/tejas-singh-0212}
+    \;|\;
+    \href{https://linkedin.com/in/tejas-singh-4695a1386}{linkedin.com/in/tejas-singh-4695a1386}
+    \;|\;
+    \href{https://leetcode.com/u/ti7rd2gBwq/}{LeetCode}
+    \;|\;
+    \href{https://codeforces.com/profile/tejas.singh}{Codeforces}
+\end{center}
+
+\vspace{-2pt}
+
+\section*{Education}
+\textbf{Shri Mata Vaishno Devi University (SMVDU)}, Katra, Jammu \& Kashmir \hfill 2025--2029\\
+B.Tech. in Computer Science and Engineering \hfill \textbf{CGPA: 9.45/10}
+
+\section*{Technical Skills}
+\textbf{Languages:} C, C++, Python, Go (learning)\\
+\textbf{DevOps / Systems:} Linux (Parrot OS), Git, GitHub Actions, Docker (familiar)\\
+\textbf{ML / DL:} NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, Keras, PyTorch; ANN, CNN, Transfer Learning\\
+\textbf{Web / Backend:} React, Next.js, Flask, Firebase, Firestore, MapLibre, Leaflet, REST APIs
+
+\section*{Projects}
+
+\textbf{Tool Directory} \hfill
+\href{https://github.com/tejas-singh-0212/tool-directory}{GitHub}
+\;|\;
+\href{https://toollkit.qd.je/}{Live}\\[-1pt]
+\textit{Python, GitHub Actions, GitHub Pages, JSON}
+\begin{itemize}
+  \item Built and maintained a searchable directory containing \textbf{400+ tools} across AI, developer, productivity, cybersecurity, and other categories.
+  \item Implemented CI validation on pushes and pull requests to verify JSON syntax and tool-record structure before changes reach \texttt{main}.
+  \item Added a scheduled GitHub Actions workflow that runs \textbf{monthly} link-health checks, with optional strict failure handling for broken URLs.
+  \item Maintained \textbf{250+ commits} and incorporated an external community contribution through a pull request.
+\end{itemize}
+
+\textbf{SkillHub} \hfill
+\href{https://github.com/tejas-singh-0212/SkillHub}{GitHub}
+\;|\;
+\href{https://skill-hub-gir9.vercel.app/}{Live}\\[-1pt]
+\textit{Next.js, React, Firebase, Firestore, Leaflet, Geohashing}
+\begin{itemize}
+  \item Built a deployed community marketplace for discovering, booking, and exchanging local skills through paid, free, or barter-based services.
+  \item Implemented geospatial discovery using \textbf{Geohashing} and Firestore bounding-box queries to locate nearby users.
+  \item Added real-time chat, notifications, booking conflict detection, and atomic Firestore updates to prevent unread-count race conditions.
+\end{itemize}
+
+\textbf{Suraksha Path} \hfill
+\href{https://github.com/tejas-singh-0212/Suraksha-Path}{GitHub}
+\;|\;
+\href{https://suraksha-path-mu.vercel.app/}{Live}\\[-1pt]
+\textit{React, Flask, Python, SciPy, MapLibre, LocationIQ}
+\begin{itemize}
+  \item Developed a hackathon prototype that ranks walking routes by safety rather than distance using lighting, police proximity, crowd density, and crime-risk factors.
+  \item Implemented a \textbf{KDTree}-based nearest-neighbor search over a \textbf{2,000-point} urban safety dataset to score route geometry efficiently.
+  \item Integrated live geolocation tracking, map-based route visualization, and an emergency SOS interface.
+\end{itemize}
+
+\section*{Research / Internship}
+\textbf{Computer Vision Summer Internship} \hfill 2026\\
+\textit{Under faculty supervision --- Camouflaged Object Detection}
+\begin{itemize}
+  \item Studied deep learning foundations and computer vision through CampusX coursework as preparation for research on camouflaged object detection.
+  \item Practiced ANN, CNN, and transfer-learning workflows using \textbf{PyTorch/TensorFlow/Keras} and Google Colab T4 GPUs.
+  \item Currently preparing to begin implementation and experimentation on the assigned camouflaged-object-detection research problem.
+\end{itemize}
+
+\section*{Certifications}
+\textbf{Python}, \textbf{C}, and \textbf{Go} certifications from Coddy; see
+\href{https://coddy.tech/certifications/iZ8fp4-python-ZP9neU}{Python},
+\href{https://coddy.tech/certifications/iZ8fp4-c-0xW5Z9}{C},
+\href{https://coddy.tech/certifications/iZ8fp4-go-uvjTCx}{Go}.
+
+\end{document}
