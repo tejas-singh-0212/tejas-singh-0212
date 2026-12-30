@@ -1,131 +1,123 @@
-[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)]()
+# 👋 Hi, I'm Tejas Singh
 
-<h1 align="center">Hey there! 👋 I'm Tejas Singh</h1>
+**Backend-curious CSE undergrad | CP enthusiast | learning Node.js, Docker & Go**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=B.Tech+CSE+Student+%7C+AI+%26+Data+Science;Computer+Vision+%7C+Python+%7C+DSA;Research+Oriented+%7C+Project+Driven+Learner;Learning+Deeply+%7C+Building+Honestly&center=true&width=700&height=45" />
-</p>
-
-<p align="center">
-  <b>🚀 AI & Data Science | Computer Vision | DSA | Research-Oriented Learner 🚀</b>
-</p>
-
-<p align="center">
-  <a href="www.linkedin.com/in/tejas-singh-4695a1386">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:tejassingh74823@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/tejas-singh-0212">
-    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tejas-singh-0212&label=Profile+Views&color=blue&style=for-the-badge"/>
-</p>
-
-<hr/>
-
-## 🧠 About Me
-
-🎓 **B.Tech Computer Science & Engineering (2025–2029)**  
-🏫 **Shri Mata Vaishno Devi University, Katra**  
-📈 **CGPA:** 9.45/10
-
-I am a **research-inclined Computer Science student** with strong interests in **Artificial Intelligence, Data Science, and Computer Vision**.
-
-I enjoy:
-- Working on **real-world problem statements**
-- Building **ML-driven systems**
-- Strengthening **core CS fundamentals**
-- Understanding systems **beyond surface-level APIs**
-
-> I believe in learning deeply, building honestly, and growing consistently.
+🎓 B.Tech Computer Science & Engineering, SMVDU Katra (2025–2029) · CGPA: 9.45/10
+💻 Parrot OS · VSCodium
+🤝 Open to hybrid internships/opportunities
 
 ---
 
-## 🛠️ Technical Skillset
+## 🛠️ Tech Stack
 
-### 👨‍💻 Programming
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js"/>
-  <img src="https://img.shields.io/badge/Firebase-v10-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-</p>
+**Confident:**
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
 
-### 🌐 Dev & Tools
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-</p>
+**Currently learning** *(intermediate · self-taught)*:
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 
 ---
 
-## 🚀 Key Projects
+## 💼 Experience
 
-### 🛠️ [SkillHub - Full-Stack Skill Sharing Platform](https://github.com/tejas-singh-0212/SkillHub)
-**Status:** 🌐 [SkillHub](https://skill-hub-gir9.vercel.app/) 
-- **The Goal:** A robust platform for users to discover, share, and manage professional skills.
-- **Tech Stack:** Next.js, React 18, Tailwind CSS, Firebase Auth, Firestore (NoSQL), react-leaflet, geofire-common, Nominatim API, ImgBB API
-- **Key Features:** Developed custom CRUD logic for skill management, integrated a persistent database, and handled secure user sessions.
-- **Challenge Overcome:** Transitioned from basic script logic to a multi-tier architecture, ensuring seamless communication between the frontend and backend.
-
-### 🛡️ [Suraksha-Path - Safety-First Navigation](https://github.com/tejas-singh-0212/Suraksha-Path)
-**Status:** 🌐 [Suraksha-Path](https://suraksha-path-mu.vercel.app/)
-- **The Goal:** A smart city navigation prototype that prioritizes pedestrian safety over speed using a weighted Safety Index.
-- **Tech Stack:** React 18, Flask, MapLibre GL, Tailwind CSS, Pandas, NumPy, SciPy (KDTree), LocationIQ API
-- **Key Features:** Safety Score routing (lighting, police proximity, crowd density, crime data), real-time GPS auto-follow, AI-driven KDTree spatial risk analysis over a 2,000-point urban dataset, one-tap Emergency SOS with siren + strobe.
-- **Built for:** Hackathon 2026 — Team STRAWHATS, Bengaluru dataset.
-
-### 🔧 [Tool Directory - AI & Dev Tools](https://github.com/tejas-singh-0212/tool-directory)
-**Status:** 🌐 [Ultimate Toolkit](https://toollkit.qd.je/)
-- **The Goal:** A searchable directory of 400+ AI tools, developer resources, and web apps across 26 categories.
-- **Tech Stack:** Vanilla HTML/CSS/JS, Python (validation), GitHub Actions (CI), GitHub Pages
-- **Key Features:** Zero-dependency (no frameworks, no build step, no backend), live client-side search & category filters, dark/light mode with persistence, one-click URL copy, CI with JSON schema validation + automated link health checks.
+- **Technical Lead — Code Club, SMVDU** *(Aug 2026–present)*
+  DSA & problem-solving sessions, internal coding contests · mentored ~100 students · [Club LinkedIn](https://www.linkedin.com/company/code-club-smvdu)
+- **Research Intern (Remote)** *(1 Jun – 15 Jul 2026)* — under **Dr. Vipal Kumar Sharma**
+  Camouflaged Object Detection in Complex Environments · CAMO & CHAMELEON datasets · PyTorch · [Certificate](./2026-internship-completion-certificate.pdf)
+  *Explored deep learning — realised backend systems are my field.*
 
 ---
 
-## GitHub Activity
+## 🚀 Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tejas-singh-0212&show_icons=true&theme=radical" width = 48%/></td>
-<img src="https://streak-stats.demolab.com/?user=tejas-singh-0212&theme=radical" width = 48%/>
-  </tr>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejas-singh-0212&theme=react-dark&area=true&hide_border=true" width="98%"/>
-</p>
+<h3><a href="https://github.com/tejas-singh-0212/setu">Setu</a></h3>
+<p><i>🏆 Ananta Hackathon · SMVDU</i></p>
+<ul><li>Watches websites/APIs — latency, status, DNS & cert expiry</li><li>Detects schema drift + latency/5xx anomalies; diagnosis with 3 ranked remedies</li><li>Read-only monitoring — a human closes the incident</li></ul>
+<p><code>React · Express · PostgreSQL (Supabase) · Groq</code><br><a href="https://setu-theta-three.vercel.app">🌐 Live</a> · <a href="https://github.com/tejas-singh-0212/setu">💻 Code</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/tejas-singh-0212/SkillHub">SkillHub</a></h3>
+<p><i>🏆 <a href="https://unstop.com/hackathons/elite-hack-10-jb-institute-of-engineering-and-technology-1633676">Elite Hack 1.0</a> · Team Bit Benders</i></p>
+<ul><li>Local skill exchange — free, paid or barter</li><li>Geospatial discovery map + real-time chat & bookings</li><li>Conflict detection, ratings, live notifications</li></ul>
+<p><code>Next.js · Firebase · Leaflet/geohashing</code><br><a href="https://skill-hub-gir9.vercel.app/">🌐 Live</a> · <a href="https://github.com/tejas-singh-0212/SkillHub">💻 Code</a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/tejas-singh-0212/Suraksha-Path">Suraksha-Path</a></h3>
+<p><i>🏆 Hackathon 2026 · Team STRAWHATS</i></p>
+<ul><li>Safety-first routing — scores routes by lighting, police proximity & crime data</li><li>SciPy KDTree risk analysis over a 2,000-point Bengaluru dataset</li><li>GPS auto-follow + one-tap SOS (siren + strobe)</li></ul>
+<p><code>React · Flask · MapLibre · LocationIQ</code><br><a href="https://suraksha-path-mu.vercel.app/">🌐 Live</a> · <a href="https://github.com/tejas-singh-0212/Suraksha-Path">💻 Code</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/tejas-singh-0212/tool-directory">Tool Directory</a></h3>
+<p><i>Open source · 11 forks</i></p>
+<ul><li>440 AI/dev tools, 26 categories — live search & filters</li><li>Zero-dependency static site, no build step or backend</li><li>Python CI: JSON validation + link health checks</li></ul>
+<p><code>Vanilla JS · GitHub Pages · GitHub Actions</code><br><a href="https://toollkit.qd.je/">🌐 Live</a> · <a href="https://github.com/tejas-singh-0212/tool-directory">💻 Code</a></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/tejas-singh-0212/Debrief">Debrief</a></h3>
+<p><i>🏆 ABTalks Vibe Coding Hackathon · The AI Cohort</i></p>
+<ul><li>AI interviewer built from a learner's completed curriculum</li><li>Adaptive 8–10 question plan with follow-ups per answer</li><li>Structured feedback — strengths, gaps, next steps</li></ul>
+<p><code>FastAPI · NVIDIA NIM · Redis</code><br><a href="https://debrief-weld.vercel.app">🌐 Live</a> · <a href="https://github.com/tejas-singh-0212/Debrief">💻 Code</a></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/tejas-singh-0212/CPP-playground">DSA / CP Practice</a></h3>
+<p><i>C++ · LeetCode · Codeforces</i></p>
+<ul><li><a href="https://github.com/tejas-singh-0212/CPP-playground">125 LeetCode problems</a> in C++</li><li><a href="https://github.com/tejas-singh-0212/Introduction-to-C">148 C programs</a> — arrays to linked lists, stacks & queues</li><li>Contest stats below ↓</li></ul>
+<p><code>C++ · C</code></p>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⚡ Competitive Programming
+
+- **LeetCode:** 115 solved (67 Easy · 44 Medium · 4 Hard) — [@tejas-singh-1729](https://leetcode.com/u/tejas-singh-1729/)
+- **Codeforces:** 223 problems · Rating **1046** (max 1120, Newbie) — [@tejas.singh](https://codeforces.com/profile/tejas.singh)
+- **Preferred language:** C++
 
 ---
 
 ## 📫 Connect With Me
 
-<p align="center">
-  <a href="www.linkedin.com/in/tejas-singh-4695a1386">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-  </a>
-   <a href="mailto:tejassingh74823@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+<a href="https://www.linkedin.com/in/tejas-singh-4695a1386"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/tejas-singh-0212"><img src="https://img.shields.io/badge/GitHub-171515?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:tejassingh74823@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://leetcode.com/u/tejas-singh-1729/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+<a href="https://codeforces.com/profile/tejas.singh"><img src="https://img.shields.io/badge/Codeforces-1F8AC0?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+<a href="./Tejas_Singh_Resume.pdf"><img src="https://img.shields.io/badge/Resume-8B0000?style=flat-square&logo=googledocs&logoColor=white" alt="Resume"/></a>
+
+☁️ Cloud labs & badges: [Google Arcade](https://www.skills.google/public_profiles/ef4b9046-df07-4a40-8e57-265756492321) · [Credly](https://www.credly.com/users/tejas-singh.f72c6c12/badges/credly)
 
 ---
 
-<p align="center">
-  <i>“Learn deeply. Build honestly. Grow consistently.”</i>
-</p>
+<p><i>// built on Parrot OS · edited in VSCodium</i></p>
